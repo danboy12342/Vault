@@ -73,6 +73,30 @@
             }
           },
           {
+            "id": "ba1ee8c31fe118bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/dm/Downloads/analysis/README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
             "id": "f11bd525be012938",
             "type": "leaf",
             "state": {
@@ -145,7 +169,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -329,7 +353,7 @@
       "media-extended:Open media quick switcher": false
     }
   },
-  "active": "ed14e9dc5006324b",
+  "active": "ba1ee8c31fe118bf",
   "lastOpenFiles": [
     "Fluid Dynamics Block 2/Fluid Dynamics/Bernoulli Equation.md",
     "Fluid Dynamics Block 2/Formula Sheet.md",
